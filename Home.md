@@ -4,7 +4,7 @@
 
 ### Automaton
 
-Automatons are the new protectors of villages. These intricate and sentient creations are built with precision and purpose. They are stronger and fiercer than Iron Golems, and can be repaired using Bronze Ingots.
+Automatons can be created in a similar manner as Iron Golems. These intricate and sentient creations are built with precision and purpose. They are strong, fierce, and will protect their creator at all costs. They can be repaired using Bronze Ingots.
 
 <img src="https://cdn.modrinth.com/data/avrKhvsK/images/442f4ced7276c63d30e0b2e7062db436e2386ad4.png" height="300" />
 
