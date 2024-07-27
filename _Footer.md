@@ -1,1 +1,1 @@
-<a href="https://bisecthosting.com/PixelDream" target="_blank">![BH_BANNER](https://www.bisecthosting.com/images/CF/MythicMobs/BH_MM_PROMO.webp)</a>
+<a href="https://bisecthosting.com/PixelDream" target="_blank">![BH_BANNER](https://www.bisecthosting.com/images/CF/Mobs_of_Mythology/BH_MOM_promo.webp)</a>
